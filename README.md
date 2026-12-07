@@ -1,6 +1,6 @@
 # Hi, I'm Matt Gregory, aka Double D
 
-You might know me as SaltyIntrovert. That was my old name here. Same person, new projects.
+Previously known as Chymaera3301, and before that SaltyIntrovert. Same person, too many names, new projects.
 
 I fix things. Cars, computers, whatever's broken on my desk this week. For a long time that meant scripts for work (PowerShell, Python, some HTML forms), and you'll still find those further down this page. These days most of my time goes into something a lot bigger.
 
