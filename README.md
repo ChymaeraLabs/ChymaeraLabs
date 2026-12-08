@@ -1,4 +1,4 @@
-# Hi, I'm Matt Gregory, aka Double D
+# Hi, I'm Matt, aka Double D
 
 Previously known as Chymaera3301, and before that SaltyIntrovert. Same person, too many names, new projects.
 
