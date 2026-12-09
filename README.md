@@ -8,15 +8,15 @@ I fix things. Cars, computers, whatever's broken on my desk this week. For a lon
 
 It started as frustration. Three things, really.
 
-I couldn't find CAD software I liked. I wanted something that felt like SketchUp, and nothing on Linux did. I also do my own car tuning, and the good tools for that lived on Windows too. And a lot of the Linux desktop felt stuck in the past to me. It worked, but it wasn't nice to use.
+I couldn't find CAD software I liked. I wanted something that felt like SketchUp, and nothing on Linux did. I also do my own car tuning, and the good tools for that lived on Windows too. And a lot of the Linux desktop felt stuck in the past to me. It worked, but it wasn't what I was looking for.
 
-So I went back to Windows. Mostly for CAD and tuning. And then I got tired of it. The forced monitoring, the data collection, Copilot pushed into everything when it isn't even that good. I'd been planning my return to Linux for years, but I still hadn't found a CAD program I could live with.
+So I went back to Windows. Mostly for CAD, gaming, and tuning. Then I got tired of Windows, again. The forced monitoring, the data collection, Copilot pushed into everything. I'd been planning my return to Linux for years, but I still hadn't found a CAD program I could live with and wasn't sure about the gaming.
 
-So I started researching. And I decided to use Claude to fast-track the whole thing: get back to Linux for good, drop my dependence on Microsoft, and stop paying for expensive subscription apps and services I didn't want in the first place.
+So I started researching. And I decided to use Claude to fast-track the whole thing: get back to Linux for good, drop my dependence on Microsoft, and stop paying for expensive subscription apps and services I didn't use constantly to justify the price.
 
 That turned into Artifex. It's a set of projects that fit together: an operating system, the desktop it runs, a CAD program, a security watcher, a local assistant, and a few tools I needed along the way. I design them, test them on my own machines and make the calls. Claude does a lot of the building with me, and I'd rather say that up front than hide it.
 
-What I want from all of it is simple. Software that runs on my own computer, doesn't watch me, doesn't need a subscription, and is quick on modest hardware. Everything of mine is open source.
+What I'm aiming for; Software that runs on my own computer, doesn't watch me, doesn't need a subscription, and is quick on modest hardware.
 
 ## What's in it
 
