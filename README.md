@@ -12,9 +12,9 @@ I couldn't find CAD software I liked. I wanted something that felt like SketchUp
 
 So I went back to Windows. Mostly for CAD, gaming, and tuning. Then I got tired of Windows, again. The forced monitoring, the data collection, Copilot pushed into everything. I'd been planning my return to Linux for years, but I still hadn't found a CAD program I could live with and wasn't sure about the gaming.
 
-So I started researching. And I decided to use Claude to fast-track the whole thing: get back to Linux for good, drop my dependence on Microsoft, and stop paying for expensive subscription apps and services I didn't use constantly to justify the price.
+So I started researching. And I decided to fast-track the whole thing: get back to Linux for good, drop my dependence on Microsoft, and stop paying for expensive subscription apps and services I didn't use constantly to justify the price.
 
-That turned into Artifex. It's a set of projects that fit together: an operating system, the desktop it runs, a CAD program, a security watcher, a local assistant, and a few tools I needed along the way. I design them, test them on my own machines and make the calls. Claude does a lot of the building with me, and I'd rather say that up front than hide it.
+That turned into Artifex. It's a set of projects that fit together: an operating system, the desktop it runs, a CAD program, a security watcher, a local assistant, and a few tools I needed along the way. I design them, test them on my own machines and make the calls. Claude does a lot of the building with me, and every change is reviewed and tested before it ships.
 
 What I'm aiming for; Software that runs on my own computer, doesn't watch me, doesn't need a subscription, and is quick on modest hardware.
 
